@@ -1,6 +1,6 @@
 ## Identifiers
-* 1. Subject
-* 1. Activity
+* Subject
+* Activity
 
 ## Measurements
 
